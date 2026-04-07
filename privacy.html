@@ -82,41 +82,41 @@
     <main class="container">
         <div class="privacy-content">
             <h1>Privacy Policy for ChipLog Pro</h1>
-            <span class="last-updated">Last Updated: March 4, 2026</span>
+            <span class="last-updated">Last Updated: April 7, 2026</span>
 
             <h2>Introduction</h2>
             <p>ChipLog Pro ("the App") is committed to protecting your privacy. This Privacy Policy explains how we
-                handle information when you use our AI-powered electronic component scanner application.</p>
+                handle information when you use our AI-powered object identification scanner application.</p>
 
             <h2>Data Collection</h2>
             <p>ChipLog Pro does not collect, store, or transmit any personal information. The App operates primarily on
-                your device and does not:</p>
+                your device and does <strong>NOT:</strong></p>
             <ul>
                 <li>Collect personal data (name, email, phone number, etc.)</li>
                 <li>Track your location</li>
-                <li>Gather usage analytics</li>
+                <li>Link usage analytics, scans, or vault data to your personal identity</li>
                 <li>Share data with third parties beyond what is described below</li>
                 <li>Require user accounts or registration</li>
             </ul>
 
             <h2>Camera Permission</h2>
-            <p>ChipLog Pro requires access to your device's camera to function properly. How we use camera access:</p>
+            <p>ChipLog Pro requires access to your device's camera for scanning objects. How we use camera access:</p>
             <ul>
-                <li>Capture images of electronic components for identification</li>
+                <li>Capture images of objects for identification</li>
                 <li>Transmit images securely to our AI analysis service (see "AI Image Analysis" below)</li>
             </ul>
             <p>We do NOT:</p>
             <ul>
                 <li>Store captured images on external servers</li>
-                <li>Use camera for any purpose other than component scanning</li>
+                <li>Use camera for any purpose other than object scanning</li>
                 <li>Access your photo library without explicit permission</li>
                 <li>Record video or audio</li>
             </ul>
 
             <h2>Local Storage</h2>
-            <p>All scanned component data is stored locally on your device. What is stored locally:</p>
+            <p>All scanned object data is stored locally on your device. What is stored locally:</p>
             <ul>
-                <li>Component identification results (part numbers, manufacturers, descriptions)</li>
+                <li>Object identification results (part numbers, manufacturers, descriptions)</li>
                 <li>Captured images associated with scans</li>
                 <li>Project information and metadata</li>
                 <li>User preferences (theme settings)</li>
@@ -130,27 +130,23 @@
             </ul>
 
             <h2>AI Image Analysis</h2>
-            <p>ChipLog Pro uses Google's Gemini AI API to identify electronic components from captured images. How it
+            <p>ChipLog Pro uses a third-party Artificial Intelligence service to identify objects from captured images. How it
                 works:</p>
             <ol>
                 <li>You capture an image using the app</li>
-                <li>Image is transmitted via secure HTTPS to our backend proxy server (hosted on Supabase)</li>
-                <li>The proxy forwards the image to Google's Gemini API</li>
+                <li>Image is securely transmitted to our AI provider</li>
                 <li>AI analyzes the image and returns identification data</li>
                 <li>Results are displayed in the app and saved locally</li>
             </ol>
             <p>Data handling during AI analysis:</p>
             <ul>
                 <li>Images are transmitted securely using HTTPS encryption</li>
-                <li>Images are processed by Google's Gemini AI service</li>
-                <li>Images are not stored by our backend or Google's service after analysis</li>
+                <li>Images are processed by our AI provider</li>
+                <li>Images are <strong>NOT</strong> stored by our AI provider after analysis</li>
                 <li>Only the identification results (text data) are returned to the app</li>
                 <li>No personal information is included in API requests</li>
             </ul>
-            <p>Google Gemini Privacy: Images sent to Gemini are subject to Google's privacy policy. According to
-                Google's enterprise API terms, data sent via API is not used to train AI models. For more information,
-                see: <a href="https://policies.google.com/privacy" target="_blank"
-                    rel="noopener">policies.google.com/privacy</a></p>
+            <p>Our AI provider processes your images momentarily for the sole purpose of identifying the object. Once the identification is complete, the image data is discarded from the processing servers. Our AI provider is strictly prohibited from using your transmitted images to train their AI models.</p>
 
             <h2>In-App Purchases</h2>
             <p>ChipLog Pro offers a Pro subscription through Apple's App Store in-app purchase system. Subscription
@@ -169,14 +165,12 @@
             <h2>Third-Party Services</h2>
             <p>ChipLog Pro uses the following third-party services:</p>
             <ul>
-                <li><strong>Google Gemini API</strong> — Purpose: AI-powered component identification. Data shared:
-                    Captured images (temporarily, for analysis only). Privacy Policy: <a
-                        href="https://policies.google.com/privacy" target="_blank"
-                        rel="noopener">policies.google.com/privacy</a></li>
-                <li><strong>Apple StoreKit / RevenueCat</strong> — Purpose: In-app purchase management. Data handled by
-                    Apple and RevenueCat per their respective privacy policies.</li>
+                <li><strong>Third-Party AI Analysis</strong> — Purpose: AI-powered component identification. Data shared:
+                    Captured images (temporarily, for analysis only).</li>
+                <li><strong>RevenueCat</strong> — Purpose: Manages in-app subscriptions and unlocks premium features. Data shared: Anonymous app-user IDs and purchase history to validate subscriptions securely.</li>
+                <li><strong>PostHog</strong> — Purpose: Anonymous product telemetry to understand aggregate app usage, identify crashes, and improve the app. Data shared: Anonymous usage events (e.g., "scan initiated", "vault item saved"). This data is strictly non-personally identifiable.</li>
             </ul>
-            <p>No analytics, advertising, or tracking SDKs are included in the app.</p>
+            <p>No advertising SDKs or cross-site tracking systems are included in the app. Your Vault contents are never sent to analytics providers.</p>
 
             <h2>Data Security</h2>
             <p>We implement appropriate security measures to protect data:</p>
@@ -223,14 +217,12 @@
             <h2>Summary</h2>
             <div class="summary-grid">
                 <div class="summary-item">✅ No personal data collection</div>
-                <div class="summary-item">✅ No user tracking or analytics</div>
+                <div class="summary-item">✅ Anonymous telemetry only</div>
                 <div class="summary-item">✅ All data stored locally on your device</div>
                 <div class="summary-item">✅ Images sent to AI service only for analysis (not stored)</div>
                 <div class="summary-item">✅ You control all your data</div>
                 <div class="summary-item">✅ No advertising or third-party sharing</div>
             </div>
-
-            <p style="margin-top: 2rem;">By using ChipLog Pro, you agree to this Privacy Policy.</p>
         </div>
     </main>
 
